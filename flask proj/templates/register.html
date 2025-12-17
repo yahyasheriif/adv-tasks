@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}Register{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1>Create account</h1>
+
+    <form method="POST" action="/register">
+        <label for="name">Full name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+
+        <label for="user">Username</label>
+        <input type="text" id="user" name="user" placeholder="Choose a username" required>
+
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Choose a password" required>
+
+        <button type="submit" class="btn">Register</button>
+    </form>
+
+    <div class="links">
+        Already have an account?
+        <a href="/login">Login</a>
+    </div>
+</div>
+{% endblock %}
